@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#181818">
+  <meta name="description" content="A student prototype for understanding applicant activity on internship listings. All data is made up.">
+  <title>Jobs · Handshake student prototype</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body data-mobile-view="detail">
+  <a class="skip" href="#detail">Skip to job details</a>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">h</span><span>Handshake</span></div>
+    <nav aria-label="Job workspace">
+      <button type="button" data-tab="jobs" aria-current="page">Jobs</button>
+      <button type="button" data-tab="saved">Saved</button>
+      <button type="button" data-tab="applied">Applications</button>
+    </nav>
+    <span class="prototype desktop-label">Prototype with made-up data</span>
+    <button class="avatar" type="button" data-action="menu" aria-label="Open demo student menu">MR</button>
+  </header>
+  <header class="mobile-head">
+    <button class="circle" type="button" data-action="browse" aria-label="Back to job results" data-icon="back"></button>
+    <strong id="mobile-title">Python Engineering Intern</strong>
+    <button class="circle" type="button" data-action="menu" aria-label="Open job options" data-icon="more"></button>
+  </header>
+  <main class="workspace">
+    <aside class="rail" aria-label="Job results">
+      <div class="rail-tools">
+        <h1 id="list-title">Find jobs</h1>
+        <div class="search-field"><span data-icon="search"></span><input id="search" type="search" placeholder="Search jobs or companies" aria-label="Search jobs or companies"></div>
+        <div class="filters">
+          <label class="location"><span data-icon="pin"></span><select id="location" aria-label="Filter by location"><option value="">All locations</option><option>Detroit, MI</option><option>Ann Arbor, MI</option><option>Remote</option></select><span data-icon="down"></span></label>
+          <button class="filter" id="early" type="button" aria-pressed="false">Under 10 applicants</button>
+        </div>
+      </div>
+      <div class="rail-meta"><span id="result-count" role="status"></span><span>Summer 2027</span></div>
+      <ul id="results" aria-label="Internships"></ul>
+      <div id="list-empty" hidden></div>
+      <span class="prototype rail-label">Prototype with made-up data</span>
+    </aside>
+    <article id="detail" class="detail" aria-label="Job details" tabindex="-1"></article>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <noscript>Enable JavaScript to explore this interactive internship prototype.</noscript>
+</body>
+</html>
